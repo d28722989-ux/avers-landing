@@ -1,0 +1,979 @@
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЧП АВЕРС — регулятори росту рослин</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f6f9f3;
+            color: #1e2b1c;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== HEADER / NAV ===== */
+        .header {
+            background: #ffffff;
+            box-shadow: 0 4px 20px rgba(0, 40, 0, 0.06);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            background: #2a7a2f;
+            color: #fff;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .logo-text {
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: -0.5px;
+            color: #1e3b1c;
+        }
+
+        .logo-text span {
+            color: #2a7a2f;
+        }
+
+        .header-phones {
+            display: flex;
+            gap: 16px 24px;
+            flex-wrap: wrap;
+            align-items: center;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .header-phones a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #1e2b1c;
+            transition: color 0.2s;
+            background: #f0f7ed;
+            padding: 6px 14px 6px 12px;
+            border-radius: 40px;
+        }
+
+        .header-phones a i {
+            color: #2a7a2f;
+            font-size: 0.9rem;
+        }
+
+        .header-phones a:hover {
+            color: #2a7a2f;
+            background: #e4f0df;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 56px 0 48px;
+            background: linear-gradient(145deg, #f6f9f3 0%, #e8f3e3 100%);
+            border-bottom: 1px solid rgba(42, 122, 47, 0.10);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+
+        .hero-content h1 span {
+            color: #2a7a2f;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: #2f442c;
+            max-width: 500px;
+            margin-bottom: 24px;
+            font-weight: 500;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #ffffffcc;
+            backdrop-filter: blur(4px);
+            padding: 8px 18px 8px 16px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 12px rgba(0, 30, 0, 0.06);
+            border: 1px solid rgba(42, 122, 47, 0.15);
+        }
+
+        .hero-badge i {
+            color: #2a7a2f;
+            font-size: 1.1rem;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-plant-icon {
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 30px 40px;
+            box-shadow: 0 20px 50px rgba(42, 122, 47, 0.10);
+            border: 1px solid rgba(42, 122, 47, 0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .hero-plant-icon i {
+            font-size: 72px;
+            color: #2a7a2f;
+            margin-bottom: 12px;
+        }
+
+        .hero-plant-icon .tagline {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #1e3b1c;
+        }
+
+        .hero-plant-icon .sub-tagline {
+            font-size: 0.95rem;
+            color: #3d5a3a;
+            margin-top: 4px;
+        }
+
+        /* ===== SECTION TITLE ===== */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .section-subtitle {
+            color: #3d5a3a;
+            font-size: 1.05rem;
+            margin-bottom: 32px;
+        }
+
+        .section-title span {
+            color: #2a7a2f;
+        }
+
+        /* ===== PRODUCTS ===== */
+        .products {
+            padding: 56px 0 64px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 24px;
+        }
+
+        .product-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 24px 18px 18px;
+            box-shadow: 0 8px 30px rgba(0, 30, 0, 0.04);
+            border: 1px solid rgba(42, 122, 47, 0.07);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(42, 122, 47, 0.09);
+            border-color: rgba(42, 122, 47, 0.15);
+        }
+
+        .product-icon {
+            font-size: 38px;
+            color: #2a7a2f;
+            background: #f0f7ed;
+            width: 64px;
+            height: 64px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+
+        .product-name {
+            font-weight: 700;
+            font-size: 1.05rem;
+            margin-bottom: 4px;
+            color: #1e2b1c;
+        }
+
+        .product-sub {
+            font-size: 0.8rem;
+            color: #5a7357;
+            margin-bottom: 10px;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        }
+
+        .product-price {
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: #1e3b1c;
+            background: #f4faf1;
+            padding: 4px 18px;
+            border-radius: 40px;
+            border: 1px solid rgba(42, 122, 47, 0.10);
+            margin-top: 4px;
+            margin-bottom: 14px;
+        }
+
+        .product-price small {
+            font-weight: 500;
+            font-size: 0.75rem;
+            color: #3d5a3a;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: #2a7a2f10;
+            color: #2a7a2f;
+            font-size: 0.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 2px 10px;
+            border-radius: 30px;
+            border: 1px solid #2a7a2f20;
+            letter-spacing: 0.3px;
+        }
+
+        /* ===== BUTTON BUY ===== */
+        .btn-buy {
+            background: #2a7a2f;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            margin-top: 6px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .btn-buy:hover {
+            background: #1e6323;
+        }
+
+        .btn-buy:active {
+            transform: scale(0.96);
+        }
+
+        .btn-buy i {
+            font-size: 0.85rem;
+        }
+
+        /* ===== WHY / ADVANTAGES ===== */
+        .advantages {
+            padding: 40px 0 56px;
+            background: #ffffff;
+            border-top: 1px solid rgba(42, 122, 47, 0.06);
+            border-bottom: 1px solid rgba(42, 122, 47, 0.06);
+        }
+
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 24px;
+            margin-top: 8px;
+        }
+
+        .advantage-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            background: #f6f9f3;
+            border-radius: 16px;
+        }
+
+        .advantage-item i {
+            font-size: 28px;
+            color: #2a7a2f;
+            width: 40px;
+            text-align: center;
+        }
+
+        .advantage-item span {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #1e2b1c;
+        }
+
+        /* ===== CONTACT / ORDER ===== */
+        .contact {
+            padding: 56px 0 64px;
+            background: linear-gradient(145deg, #f6f9f3 0%, #edf6e8 100%);
+        }
+
+        .contact-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+        }
+
+        .contact-info h2 span {
+            color: #2a7a2f;
+        }
+
+        .contact-info p {
+            font-size: 1rem;
+            color: #2f442c;
+            margin-bottom: 20px;
+            max-width: 440px;
+        }
+
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: #ffffff;
+            padding: 12px 20px 12px 16px;
+            border-radius: 60px;
+            box-shadow: 0 2px 12px rgba(0, 30, 0, 0.04);
+            border: 1px solid rgba(42, 122, 47, 0.06);
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: background 0.2s;
+            max-width: 360px;
+        }
+
+        .contact-item i {
+            color: #2a7a2f;
+            font-size: 1.2rem;
+            width: 28px;
+            text-align: center;
+        }
+
+        .contact-item:hover {
+            background: #f0f7ed;
+        }
+
+        .contact-item a {
+            color: #1e2b1c;
+        }
+
+        .contact-item a:hover {
+            color: #2a7a2f;
+        }
+
+        .contact-note {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #3d5a3a;
+            background: #ffffffcc;
+            padding: 10px 20px;
+            border-radius: 40px;
+            display: inline-block;
+            border: 1px solid rgba(42, 122, 47, 0.08);
+        }
+
+        .contact-note i {
+            color: #2a7a2f;
+            margin-right: 8px;
+        }
+
+        .contact-form-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 28px 30px;
+            box-shadow: 0 12px 40px rgba(0, 30, 0, 0.04);
+            border: 1px solid rgba(42, 122, 47, 0.06);
+        }
+
+        .contact-form-card h3 {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+        }
+
+        .contact-form-card p {
+            color: #3d5a3a;
+            font-size: 0.9rem;
+            margin-bottom: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            color: #3d5a3a;
+            margin-bottom: 4px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #dce8d8;
+            border-radius: 14px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            background: #fafcfa;
+            transition: border 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2a7a2f;
+            box-shadow: 0 0 0 4px rgba(42, 122, 47, 0.08);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .btn-submit {
+            background: #2a7a2f;
+            color: #ffffff;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .btn-submit:hover {
+            background: #1e6323;
+        }
+
+        .btn-submit:active {
+            transform: scale(0.97);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #1e2b1c;
+            color: #c6d9c2;
+            padding: 28px 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+        }
+
+        .footer-brand {
+            font-weight: 700;
+            color: #eaf5e7;
+        }
+
+        .footer-brand span {
+            color: #7cb87a;
+        }
+
+        .footer-phones a {
+            color: #c6d9c2;
+            margin: 0 6px;
+            transition: color 0.2s;
+        }
+
+        .footer-phones a:hover {
+            color: #ffffff;
+        }
+
+        /* ===== TOAST (JS) ===== */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1e2b1c;
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.20);
+            opacity: 0;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            pointer-events: none;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .toast i {
+            color: #7cb87a;
+            font-size: 1.2rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-content h1 {
+                font-size: 2.4rem;
+            }
+
+            .hero-plant-icon {
+                max-width: 320px;
+                margin: 0 auto;
+            }
+
+            .contact-wrap {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-item {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header-inner {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+
+            .header-phones {
+                justify-content: center;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .product-card {
+                padding: 16px 12px;
+            }
+
+            .product-price {
+                font-size: 1.2rem;
+                padding: 2px 14px;
+            }
+
+            .contact-form-card {
+                padding: 20px 16px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+                <div class="logo-text">ЧП <span>АВЕРС</span></div>
+            </div>
+            <div class="header-phones">
+                <a href="tel:+380502731754"><i class="fas fa-phone-alt"></i> 050 273 17 54</a>
+                <a href="tel:+380970270477"><i class="fas fa-phone-alt"></i> 097 027 04 77</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Регулятори росту <br /><span>рослин</span> від ЧП АВЕРС</h1>
+                <p>Висока якість, доступні ціни та професійна підтримка для вашого врожаю.</p>
+                <div class="hero-badge">
+                    <i class="fas fa-truck"></i>
+                    Оптова та роздрібна продаж
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-plant-icon">
+                    <i class="fas fa-seedling"></i>
+                    <div class="tagline">Фітогормони &amp; стимулятори</div>
+                    <div class="sub-tagline">для здорового росту та великого врожаю</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Наші <span>препарати</span></h2>
+            <p class="section-subtitle">Сертифікована продукція для професійного та приватного використання</p>
+
+            <div class="products-grid" id="productGrid">
+                <!-- картки будуть вставлені через JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ADVANTAGES ===== -->
+    <section class="advantages">
+        <div class="container">
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Висока ефективність</span>
+                </div>
+                <div class="advantage-item">
+                    <i class="fas fa-balance-scale"></i>
+                    <span>Точне дозування</span>
+                </div>
+                <div class="advantage-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Швидка доставка</span>
+                </div>
+                <div class="advantage-item">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>Підтримка агрономів</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container contact-wrap">
+            <div class="contact-info">
+                <h2>Зв'яжіться <span>з нами</span></h2>
+                <p>Телефонуйте або пишіть — ми допоможемо підібрати препарати для ваших культур.</p>
+                <div class="contact-list">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+380502731754">050 273 17 54</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+380970270477">097 027 04 77</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>lines22@ukr.net</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Україна</span>
+                    </div>
+                </div>
+                <div class="contact-note">
+                    <i class="fas fa-clock"></i>
+                    Працюємо: Пн–Пт 9:00 – 18:00
+                </div>
+            </div>
+
+            <div class="contact-form-card" id="orderFormCard">
+                <h3><i class="fas fa-paper-plane" style="color:#2a7a2f; margin-right: 8px;"></i> Швидке замовлення</h3>
+                <p>Залиште номер телефону або повідомлення — ми передзвонимо.</p>
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="formName">Ваше ім'я</label>
+                        <input type="text" id="formName" placeholder="Ім'я" />
+                    </div>
+                    <div class="form-group">
+                        <label for="formPhone">Телефон *</label>
+                        <input type="tel" id="formPhone" placeholder="050 123 45 67" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="formMessage">Повідомлення</label>
+                        <textarea id="formMessage" placeholder="Який препарат вас цікавить?"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-arrow-right"></i> Надіслати
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">ЧП <span>АВЕРС</span> &copy; 2025</div>
+            <div class="footer-phones">
+                <a href="tel:+380502731754">050 273 17 54</a>
+                <span style="color:#3d5a3a;">|</span>
+                <a href="tel:+380970270477">097 027 04 77</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Дякуємо! Ми зв'яжемося з вами.</span>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+            // ---------- DATA ----------
+            const products = [
+                { name: 'Гібереллін А3', sub: 'GA₃', price: '24', icon: 'fa-seedling' },
+                { name: 'Гетероауксин', sub: 'Індолілоцтова кислота', price: '14', icon: 'fa-flask' },
+                { name: 'Форхлорфенурон', sub: 'CPPU', price: '70', icon: 'fa-leaf' },
+                { name: '6-БАП (амінопурин)', sub: 'BAP', price: '55', icon: 'fa-droplet' },
+                { name: 'Індолілмасляна кислота', sub: 'IBA', price: '24', icon: 'fa-vial' },
+                { name: 'Кінетин', sub: '6-фурфуриламінопурин', price: '60', icon: 'fa-biohazard' },
+                { name: 'Нафтилуксусна кислота', sub: 'NAA', price: '6', icon: 'fa-flask' },
+                { name: 'Брасинолід', sub: 'BR', price: '45', icon: 'fa-sun' }
+            ];
+
+            // ---------- RENDER PRODUCTS ----------
+            const grid = document.getElementById('productGrid');
+
+            products.forEach((p, index) => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+
+                // badge "хіт" для деяких
+                let badge = '';
+                if (p.name === 'Гібереллін А3' || p.name === 'Гетероуксин') {
+                    badge = `<div class="product-badge">популярний</div>`;
+                }
+
+                card.innerHTML = `
+                    ${badge}
+                    <div class="product-icon"><i class="fas ${p.icon}"></i></div>
+                    <div class="product-name">${p.name}</div>
+                    <div class="product-sub">${p.sub}</div>
+                    <div class="product-price">${p.price} <small>грн/г</small></div>
+                    <button class="btn-buy" data-product="${p.name}">
+                        <i class="fas fa-shopping-cart"></i> Купити
+                    </button>
+                `;
+                grid.appendChild(card);
+            });
+
+            // ---------- BUTTON BUY ----------
+            const buyButtons = document.querySelectorAll('.btn-buy');
+            const formMessage = document.getElementById('formMessage');
+            const formCard = document.getElementById('orderFormCard');
+
+            buyButtons.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    const productName = this.getAttribute('data-product');
+                    // Заповнюємо повідомлення у формі
+                    formMessage.value = `Замовлення: ${productName}`;
+                    // Прокручуємо до форми замовлення
+                    formCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    // Невеликий фокус на поле телефону
+                    document.getElementById('formPhone').focus();
+                });
+            });
+
+            // ---------- FORM HANDLING ----------
+            const form = document.getElementById('orderForm');
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMessage');
+
+            function showToast(message) {
+                toastMsg.textContent = message || 'Дякуємо! Ми зв\'яжемося з вами.';
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 4000);
+            }
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const name = document.getElementById('formName').value.trim();
+                const phone = document.getElementById('formPhone').value.trim();
+                const message = document.getElementById('formMessage').value.trim();
+
+                if (!phone) {
+                    showToast('Будь ласка, вкажіть номер телефону.');
+                    return;
+                }
+
+                // Імітація відправки
+                console.log('📦 Замовлення:', { name, phone, message });
+
+                // Показуємо підтвердження
+                showToast(`✅ Дякуємо, ${name || 'клієнте'}! Ми передзвонимо на ${phone}.`);
+
+                // Очищаємо форму (опціонально)
+                form.reset();
+            });
+
+            // ---------- SCROLL ANIMATION (simple) ----------
+            const cards = document.querySelectorAll('.product-card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+
+            // Показуємо перші картки відразу, щоб не чекати
+            setTimeout(() => {
+                cards.forEach((card, i) => {
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, i * 80);
+                });
+            }, 200);
+
+        });
+    </script>
+
+</body>
+</html>
